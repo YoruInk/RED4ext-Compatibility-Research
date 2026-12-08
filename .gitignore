@@ -1,3 +1,22 @@
+# RED4ext research exclusions
+*.exe
+*.dll
+*.dmp
+*.bin
+*.pdb
+*.zip
+*.7z
+
+# Private research data
+/private/
+/screenshots/
+/raw-dumps/
+/local-data/
+cyberpunk2077_addresses.json
+
+# Local configuration
+.vscode/
+.idea/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
