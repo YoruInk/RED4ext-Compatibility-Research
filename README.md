@@ -195,6 +195,35 @@ Status: Unresolved.
 Original hash: 3230163856.
 
 Symbol searches, embedded string analysis and historical database inspection did not identify a reliable replacement mapping.
+## Community Findings and Upstream Progress
+
+**Update: December 9, 2026**
+
+Following the initial independent diagnostic investigation completed on December 8, additional technical findings were shared by community members in the official RED4ext issue discussion.
+
+Several of these findings align with the results documented in this repository.
+
+### Community Contributions
+
+- **BistDuEsTels:** Reported the same initialization failure on Linux/Steam Proton and identified a reduction in address database entries between patches 2.50 and 2.51.
+- **RossT76:** Identified matching missing address hashes, investigated changes to function signatures and calling conventions, and provided an experimental C++ compatibility patch with preliminary startup testing.
+- **VyrBy:** Reported matching InitScripts and LoadScripts mappings and identified function inlining affecting CollectSaveableSystems.
+- **VitorSantosH:** Linked an upstream pull request introducing support for Cyberpunk 2077 patch 2.51.
+
+### Research Integrity
+
+The original 35 diagnostic tests and initial technical findings remain documented as independent research conducted on December 8, 2026.
+
+Community contributions are documented separately to maintain clear attribution, transparency and reproducibility.
+
+The next research phase will focus on comparing the original findings against upstream changes, independently validating technical results and investigating remaining compatibility issues.
+
+### References
+
+- Official issue discussion: https://github.com/wopss/RED4ext/issues/171
+- Upstream compatibility pull request: https://github.com/wopss/RED4ext/pull/172
+
+Community-reported results have not yet been independently reproduced within this research project. No independently verified compatibility patch is currently claimed.
 
 ## Diagnostic Test Register
 
