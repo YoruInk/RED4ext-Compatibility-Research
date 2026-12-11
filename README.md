@@ -338,6 +338,17 @@ Official RED4ext repository:
 
 https://github.com/WopsS/RED4ext
 
+### Upstream Development Reference
+
+The original compatibility issue (#171) was referenced by upstream pull request #172, "Add support for patch 2.51."
+
+- Issue: https://github.com/wopss/RED4ext/issues/171
+- Pull request: https://github.com/wopss/RED4ext/pull/172
+- PR status: Closed
+- Independent compatibility validation: Pending
+
+This reference documents the connection between the reported issue and upstream development activity. No authorship of the proposed fix is claimed.
+
 ## Disclaimer
 
 This is an independent and unofficial research project. It is not affiliated with CD Projekt Red or the official RED4ext development team.
